@@ -39,3 +39,35 @@ Give your assistant read-only access to your Check-in garage. Search service rec
 Compare grocery prices across pack sizes in Codex. Pick your items and share a VkusVill cart with a single link.
 
 [Try the demo →](https://tawerka111.github.io/vkusvill-codex-marketplace/) &nbsp; · &nbsp; [Install in Codex](https://github.com/TaWerKa111/vkusvill-codex-marketplace#установка-через-codex)
+
+### [local-kb](https://github.com/TaWerKa111/local-kb) &nbsp; `Node.js` `SQLite` `MCP`
+
+> How do I share cross-repo context with AI coding agents without bloating `AGENTS.md`?
+
+Local multi-repo knowledge base CLI and MCP stdio server with hybrid FTS5 + `sqlite-vec` search, L0→L1→L2 token-budgeted retrieval, git-drift detection, and a `/no-prose` linter.
+
+[Source](https://github.com/TaWerKa111/local-kb) &nbsp; · &nbsp; [kb-studio](https://github.com/TaWerKa111/kb-studio) &nbsp; · &nbsp; [kb-voice](https://github.com/TaWerKa111/kb-voice) &nbsp; · &nbsp; [kb-drift-check](https://github.com/TaWerKa111/kb-drift-check) &nbsp; · &nbsp; [kb-digest](https://github.com/TaWerKa111/kb-digest)
+
+### [sync-harnesses](https://github.com/TaWerKa111/sync-harnesses) &nbsp; `Node.js` `CLI`
+
+> How do I keep rules and MCP configs in sync across Claude Code, Codex, Cursor, OpenCode, and Gemini CLI?
+
+Zero-dependency idempotent CLI with `--check` unified diffs and `--apply` atomic writes from a single source of truth.
+
+[Source](https://github.com/TaWerKa111/sync-harnesses)
+
+### [stack-run](https://github.com/TaWerKa111/stack-run) &nbsp; `Python` `CLI`
+
+> How do I run noisy test suites in an AI agent without burning the context window?
+
+Zero-dependency command wrapper that bounds inline head/tail output and keeps full logs in a private `0700` directory.
+
+[Source](https://github.com/TaWerKa111/stack-run)
+
+### [tg-support-bot](https://github.com/TaWerKa111/tg-support-bot) &nbsp; `Go` `SQLite` `Docker`
+
+> How do I run a private Telegram support inbox for a project without SaaS helpdesks?
+
+Self-hosted single-owner Telegram support bot template with durable SQLite ticket routing, long polling, and Docker Compose deployment.
+
+[Source](https://github.com/TaWerKa111/tg-support-bot)
