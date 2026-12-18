@@ -118,5 +118,5 @@
 </p>
 
 <p align="center">
-  <sub>Most projects live at <a href="https://github.com/dadg-tech"><b>@dadg-tech</b></a> · <a href="https://dadg-tech.github.io">dadg-tech.github.io</a></sub>
+  <sub>Most projects live at <a href="https://github.com/dadg-tech"><b>@dadg-tech</b></a> · <a href="https://dadg-tech.github.io">dadg-tech.github.io</a> · <a href="https://web.tribute.tg/d/WNc">☕ Support via Tribute</a></sub>
 </p>
